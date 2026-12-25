@@ -1,0 +1,14 @@
+# Private keys and passwords
+secrets.h
+
+# Build output
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+
+# System files
+.DS_Store
+Thumbs.db
